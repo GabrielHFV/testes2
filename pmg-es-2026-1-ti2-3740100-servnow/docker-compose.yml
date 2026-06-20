@@ -1,0 +1,4 @@
+# Atalho para a configuração em deploy/docker/.
+# Uso: docker compose up --build  (a partir desta pasta)
+include:
+  - path: deploy/docker/docker-compose.yml
